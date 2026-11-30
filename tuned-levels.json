@@ -1,0 +1,288 @@
+{
+  "level1": {
+    "bestShot": {
+      "deg": 280,
+      "pw": 0.14,
+      "time": 5.78,
+      "outcome": "crash",
+      "starsBefore": 2
+    },
+    "stars": [
+      [
+        199,
+        294
+      ],
+      [
+        480,
+        183
+      ],
+      [
+        634,
+        412
+      ]
+    ],
+    "portal": [
+      607,
+      544
+    ]
+  },
+  "level2": {
+    "bestShot": {
+      "deg": 92,
+      "pw": 0.16,
+      "time": 10.63,
+      "outcome": "crash",
+      "starsBefore": 2
+    },
+    "stars": [
+      [
+        486,
+        308
+      ],
+      [
+        770,
+        96
+      ],
+      [
+        843,
+        468
+      ]
+    ],
+    "portal": [
+      565,
+      429
+    ]
+  },
+  "level3": {
+    "bestShot": {
+      "deg": 36,
+      "pw": 0.9,
+      "time": 1.01,
+      "outcome": "crash",
+      "starsBefore": 2
+    },
+    "stars": [
+      [
+        226,
+        189
+      ],
+      [
+        389,
+        310
+      ],
+      [
+        592,
+        529
+      ]
+    ],
+    "portal": [
+      553,
+      463
+    ]
+  },
+  "level4": {
+    "bestShot": {
+      "deg": 240,
+      "pw": 0.36,
+      "time": 3.54,
+      "outcome": "crash",
+      "starsBefore": 3
+    },
+    "stars": [
+      [
+        701,
+        306
+      ],
+      [
+        500,
+        277
+      ],
+      [
+        282,
+        289
+      ],
+      [
+        107,
+        168
+      ]
+    ],
+    "portal": [
+      88,
+      146
+    ]
+  },
+  "level5": {
+    "bestShot": {
+      "deg": 70,
+      "pw": 0.22,
+      "time": 12,
+      "outcome": "timeout",
+      "starsBefore": 3
+    },
+    "stars": [
+      [
+        581,
+        177
+      ],
+      [
+        612,
+        421
+      ],
+      [
+        98,
+        388
+      ]
+    ],
+    "portal": [
+      453,
+      368
+    ]
+  },
+  "level6": {
+    "bestShot": {
+      "deg": 350,
+      "pw": 0.16,
+      "time": 5.63,
+      "outcome": "crash",
+      "starsBefore": 2
+    },
+    "stars": [
+      [
+        585,
+        307
+      ],
+      [
+        552,
+        117
+      ],
+      [
+        436,
+        67
+      ],
+      [
+        414,
+        175
+      ]
+    ],
+    "portal": [
+      409,
+      206
+    ]
+  },
+  "level7": {
+    "bestShot": {
+      "deg": 304,
+      "pw": 0.32,
+      "time": 3.21,
+      "outcome": "portal",
+      "starsBefore": 3
+    },
+    "stars": [
+      [
+        237,
+        325
+      ],
+      [
+        547,
+        208
+      ],
+      [
+        721,
+        334
+      ]
+    ],
+    "portal": [
+      806,
+      442
+    ]
+  },
+  "level8": {
+    "bestShot": {
+      "deg": 154,
+      "pw": 0.14,
+      "time": 11.87,
+      "outcome": "crash",
+      "starsBefore": 2
+    },
+    "stars": [
+      [
+        149,
+        391
+      ],
+      [
+        565,
+        150
+      ],
+      [
+        907,
+        329
+      ]
+    ],
+    "portal": [
+      540,
+      340
+    ]
+  },
+  "level9": {
+    "bestShot": {
+      "deg": 270,
+      "pw": 0.18,
+      "time": 8.89,
+      "outcome": "crash",
+      "starsBefore": 3
+    },
+    "stars": [
+      [
+        341,
+        55
+      ],
+      [
+        481,
+        304
+      ],
+      [
+        619,
+        549
+      ],
+      [
+        865,
+        533
+      ]
+    ],
+    "portal": [
+      815,
+      361
+    ]
+  },
+  "level10": {
+    "bestShot": {
+      "deg": 14,
+      "pw": 0.38,
+      "time": 4.38,
+      "outcome": "crash",
+      "starsBefore": 2
+    },
+    "stars": [
+      [
+        761,
+        483
+      ],
+      [
+        877,
+        262
+      ],
+      [
+        740,
+        83
+      ],
+      [
+        488,
+        78
+      ]
+    ],
+    "portal": [
+      325,
+      176
+    ]
+  }
+}
